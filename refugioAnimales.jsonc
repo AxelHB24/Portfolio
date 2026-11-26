@@ -1,0 +1,49 @@
+{
+    "mascotas": [
+        //holaadadadasdaadasdada
+        
+        /*hola
+        asfasf
+        asas
+        asd*/
+        
+        {
+            "id":"",
+            "nombre":"",
+            "especie": ["Perro" , "Gato"],
+            "salud": [
+                {
+                    "edad": 10,
+                    "vacunasAlDia": true,
+                    "peso": 6
+                }
+            ],
+            "cuidadosEspeciales": [
+                {
+                    "cosasQueNecesita": ["Paseos largos", "Alimento medicado"]
+                }
+            ]
+        }
+    ],
+
+    "voluntarios": [
+        {
+            "id":"",
+            "nombre":"",
+            "diasDisponibles": ["Lunes","Martes","Miércoles"],
+            "horariosDisponibles": ["Mañana","Tarde","Noche"]
+        },
+        {
+            "id":"",
+            "nombre":"",
+            "diasDisponibles": ["Lunes","Martes","Miércoles"],
+            "horariosDisponibles": ["Mañana","Tarde","Noche"]
+        },
+        {
+            "id":"",
+            "nombre":"",
+            "diasDisponibles": ["Lunes","Martes","Miércoles"],
+            "horariosDisponibles": ["Mañana","Tarde","Noche"]
+        }
+    ]
+}

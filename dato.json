@@ -1,0 +1,34 @@
+{
+  "usuarios": {
+
+    "persona1": {
+        "nombre":"",
+        "apellido":"",
+        "correo":"",
+        "coloresFavoritos": ["rojo","verde","azul"]
+    },
+
+    "persona2": {
+        "nombre":"",
+        "apellido":"",
+        "correo":""
+    }
+
+  },
+
+
+  "usuarioss": [
+    {
+        "id":"",
+        "nombre":"",
+        "apellido":"",
+        "correo":""
+    },
+    {
+        "id":"",
+        "nombre":"",
+        "apellido":"",
+        "correo":""
+    }
+  ]
+}

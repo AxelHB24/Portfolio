@@ -1,0 +1,93 @@
+{
+  "mascotas": [
+    {
+      "id": "",
+      "nombre": "",
+      "especie": [
+        "Perro",
+        "Gato"
+      ],
+      "salud": [
+        {
+          "edad": 10,
+          "vacunasAlDia": true,
+          "peso": 6
+        }
+      ],
+      "cuidadosEspeciales": [
+        {
+          "cosasQueNecesita": [
+            "Paseos largos",
+            "Alimento medicado"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "VWo5Y55EYrk",
+      "nombre": "Ricardo",
+      "especie": [
+        "Gato"
+      ],
+      "salud": [
+        {
+          "edad": 6,
+          "vacunasAlDia": true,
+          "peso": 5
+        }
+      ],
+      "cuidadosEspeciales": [
+        {
+          "cosasQueNecesita": [
+            ""
+          ]
+        }
+      ]
+    }
+  ],
+  "voluntarios": [
+    {
+      "id": "",
+      "nombre": "",
+      "diasDisponibles": [
+        "Lunes",
+        "Martes",
+        "Miércoles"
+      ],
+      "horariosDisponibles": [
+        "Mañana",
+        "Tarde",
+        "Noche"
+      ]
+    },
+    {
+      "id": "",
+      "nombre": "",
+      "diasDisponibles": [
+        "Lunes",
+        "Martes",
+        "Miércoles"
+      ],
+      "horariosDisponibles": [
+        "Mañana",
+        "Tarde",
+        "Noche"
+      ]
+    },
+    {
+      "id": "",
+      "nombre": "",
+      "diasDisponibles": [
+        "Lunes",
+        "Martes",
+        "Miércoles"
+      ],
+      "horariosDisponibles": [
+        "Mañana",
+        "Tarde",
+        "Noche"
+      ]
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}

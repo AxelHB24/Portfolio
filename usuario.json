@@ -1,0 +1,23 @@
+{
+    "usuarios": {
+        "usuario1": {
+            "nombre": "",
+            "apellido": "",
+            "correo": "",
+            "mayor_de_edad": true,
+            "ultimasCompras": ["GTA VI","COD MW 4", "FIFA 27"]
+        },
+        "usuario2": {
+            "nombre": "",
+            "apellido": "",
+            "correo": "",
+            "mayor_de_edad": true,
+            "ultimasCompras": ["GTA VI","COD MW 4", "FIFA 27"]
+        }
+    },
+    "catalogo": {
+            "plaforma": ["PS5", "XboxS", "Steam OS"],
+            "genero": ["Acción", "Aventura"]
+        }
+        
+}

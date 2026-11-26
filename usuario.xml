@@ -1,0 +1,55 @@
+<!--
+Tipos de Datos:
+
+Cadena: se representan por "", suelen ser texto.
+
+Numéricos: simpemente se escribe el número.
+
+Booleanos: true or false, verdadero o falso.
+
+Fecha: AAAA-MM-DD
+
+-->
+
+<usuarios>
+    <usuario1>
+        <nombre></nombre>
+        <apellido></apellido>
+        <correo></correo>
+        <mayor_de_edad></mayor_de_edad>
+        <ultimasCompras>
+            <compra1></compra1>
+            <compra2></compra2>
+            <compra3></compra3>
+            <compra4></compra4>
+        </ultimasCompras>
+    </usuario1>
+
+    <usuario2>
+        <nombre></nombre>
+        <apellido></apellido>
+        <correo></correo>
+        <mayor_de_edad></mayor_de_edad>
+        <ultimasCompras>
+            <compra1></compra1>
+            <compra2></compra2>
+            <compra3></compra3>
+            <compra4></compra4>
+        </ultimasCompras>
+    </usuario2>
+</usuarios>
+
+<catalogo>
+
+    <platforma>
+    
+    </platforma>
+    <genero>
+    
+    </genero>
+
+    <fecha>
+    
+    </fecha>
+
+</catalogo>

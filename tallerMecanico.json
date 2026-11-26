@@ -1,0 +1,70 @@
+{
+  "autos": [
+    //AUTO N°1
+    {
+      "id": "",
+      "patente": "AC230HC",
+      "modelo": "Renault",
+      "detalles": {
+        "anio": "2025",
+        "tipoDeFalla": [
+          "Grave"
+        ]
+      },
+      "repuestosNecesarios": [
+        "Pastillas de freno",
+        "Filtro de aceite"
+      ]
+    },
+    //AUTO N°2
+    {
+      "id": "",
+      "patente": "",
+      "modelo": "",
+      "detalles": {
+        "anio": "",
+        "tipoDeFalla": [
+          "Leve",
+          "Grave"
+        ]
+      },
+      "repuestosNecesarios": [
+        "Pastillas de freno",
+        "Filtro de aceite"
+      ]
+    },
+    //AUTO N°3
+    {
+      "id": "AnQiZH_x1lY",
+      "patente": "AI234ZO",
+      "modelo": "KIA",
+      "detalles": {
+        "anio": "2026",
+        "tipoDeFalla": [
+          "Leve"
+        ]
+      },
+      "repuestosNecesarios": [
+        "Disco de freno",
+        "Filtro de aceite",
+        "Embrague"
+      ]
+    }
+  ],
+
+  "mecanicos": [
+    //MECÁNICO N° 1
+    {
+      "id": "",
+      "nombre": "",
+      "especialidad": ""
+    },
+    //MECÁNICO N° 2
+    {
+      "id": "",
+      "nombre": "",
+      "especialidad": ""
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
