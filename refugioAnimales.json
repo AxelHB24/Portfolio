@@ -1,28 +1,6 @@
 {
   "mascotas": [
-    {
-      "id": "",
-      "nombre": "",
-      "especie": [
-        "Perro",
-        "Gato"
-      ],
-      "salud": [
-        {
-          "edad": 10,
-          "vacunasAlDia": true,
-          "peso": 6
-        }
-      ],
-      "cuidadosEspeciales": [
-        {
-          "cosasQueNecesita": [
-            "Paseos largos",
-            "Alimento medicado"
-          ]
-        }
-      ]
-    },
+    
     {
       "id": "",
       "nombre": "",
